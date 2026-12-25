@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KIỂM TRA THỬ CUỐI KÌ 1 - HOÁ 10 - 2026 - Đức Linh - Master Thượng</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>KIỂM TRA THỬ CUỐI KÌ 1 - HOÁ 10 - 2026</h1>
+    <p>Đức Linh – Master Thượng • Hệ thống tự ôn luyện 6 đề thi &amp; đề cương cuối học kì 1</p>
+  </header>
+
+  <main class="container">
+    <div id="examSelector" class="exam-selector"></div>
+
+    <div class="toolbar">
+      <div>
+        <strong id="currentExamTitle">Đề 1</strong>
+        <span id="lastScoreText" style="font-size:0.84rem;color:#64748b;margin-left:8px;"></span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+        <span id="timer" class="timer-box">45:00</span>
+        <button id="toggleTimerBtn" class="btn btn-outline">Bắt đầu tính giờ</button>
+        <button id="submitBtn" class="btn btn-primary">Nộp bài &amp; Chấm điểm</button>
+        <button id="resetBtn" class="btn btn-outline">Làm lại</button>
+      </div>
+    </div>
+
+    <div id="scoreBanner" class="score-banner">
+      <h3 id="scoreHeadline">Kết quả làm bài</h3>
+      <p id="scoreDetail"></p>
+    </div>
+
+    <div id="examContent"></div>
+
+    <footer>
+      Biên soạn: Master Phạm Đình Thượng (Đức Linh) • Chúc các em ôn tập tốt và đạt điểm cao!
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
